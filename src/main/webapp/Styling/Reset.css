@@ -1,0 +1,11 @@
+@charset "UTF-8";
+.bttn{
+	color: white;
+	border-radius: 50px;
+	background-color: blue;
+	
+}
+p{
+	color : grey;
+	font-size : 10px;
+}
